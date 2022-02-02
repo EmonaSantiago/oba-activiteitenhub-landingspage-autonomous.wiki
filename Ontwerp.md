@@ -9,3 +9,5 @@ Na een snelle schets heb ik gevraagd om feedback. Na het verwerken van de feedba
 
 Ook heb ik gewerkt op Figma voor wat meer duidelijkheid. Dit Heb ik ook meteen laten zien aan de opdrachtgever. En zijn Feedback was erg positief. 
 ![](https://github.com/EmonaSantiago/oba-activiteitenhub-landingspage-autonomous/blob/main/wiki_images/Schermafbeelding%202022-02-02%20om%2018.15.22.png)
+
+Na het ontwerpen ben verder gegaan op het [Bouwen](https://github.com/EmonaSantiago/oba-activiteitenhub-landingspage-autonomous/wiki/Bouwen)
